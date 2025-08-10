@@ -1,0 +1,56 @@
+@media screen and (max-width:1400px) {
+    .flex {
+        flex-wrap: wrap;
+        gap: 30px;
+        display: flex;
+        justify-content: space-evenly;
+    }
+}
+
+@media screen and (max-width:1110px) {
+    .about__right-name2 {
+        font-size: 18px;
+    }
+
+    .about__right-desc2 {
+        font-size: 15px;
+        text-align: left;
+        word-break: break-all;
+    }
+}
+@media screen and (max-width:925px) {
+    .about1 {
+        height: 100%;
+    }
+
+    .about__wrap {
+        gap: 20px;
+        flex-direction: column;
+    }
+}
+@media screen and (max-width:850px) {
+
+    .header__nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    .footer__nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width:680px) {
+    .header__nav-list {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .footer__nav-list {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
